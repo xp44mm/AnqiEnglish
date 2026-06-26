@@ -1,0 +1,51 @@
+﻿<metro:MetroWindow
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:metro="http://metro.mahapps.com/winfx/xaml/controls"
+    Title="词语"
+    Width="480"
+    Height="180"
+    WindowStartupLocation="CenterScreen">
+
+    <DockPanel LastChildFill="True">
+
+
+        <ToolBar VerticalAlignment="Center" DockPanel.Dock="Top">
+            <Button x:Name="openFileButton" Content="打开..." />
+
+
+
+            <TextBlock
+                x:Name="indexDisplay"
+                Margin="10,0"
+                VerticalAlignment="Center"
+                FontSize="14"
+                Text="0/0" />
+
+            <Separator />
+
+            <Button
+                x:Name="setIndex"
+                Width="120"
+                Content="转到..." />
+
+        </ToolBar>
+
+        <StackPanel HorizontalAlignment="Stretch" Orientation="Vertical">
+
+            <TextBox x:Name="word" IsReadOnly="True" />
+
+            <TextBox
+                x:Name="input"
+                FontFamily="Consolas"
+                Text="" />
+
+            <TextBox
+                x:Name="pinyin"
+                FontFamily="Consolas"
+                IsReadOnly="True" />
+
+        </StackPanel>
+    </DockPanel>
+
+</metro:MetroWindow>

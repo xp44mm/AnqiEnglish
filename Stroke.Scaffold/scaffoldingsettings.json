@@ -1,0 +1,23 @@
+{
+  "DataSource": "Data Source=D:\\Application Data\\stroke.db",
+  "Provider": "Microsoft.EntityFrameworkCore.Sqlite",
+  "ContextName": "StrokeDbContext",
+  "ContextDirectory": ".",
+  "OutputDirectory": ".",
+  "ContextNamespace": null,
+  "Namespace": null,
+  "Schemas": null,
+  "Tables": null,
+  "ProjectDirectory": ".",
+  "StartupProjectDirectory": ".",
+  "TargetFramework": null,
+  "Configuration": null,
+  "TargetRuntime": null,
+  "DataAnnotations": true,
+  "UseDatabaseNames": true,
+  "NoOnConfiguring": true,
+  "NoPluralize": false,
+  "Force": true,
+  "NoBuild": false,
+  "Verbose": false
+}

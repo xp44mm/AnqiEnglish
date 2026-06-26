@@ -1,0 +1,63 @@
+﻿<metro:MetroWindow
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:metro="http://metro.mahapps.com/winfx/xaml/controls"
+    Title="背单词"
+    Width="550"
+    Height="250"
+    WindowStartupLocation="CenterScreen">
+
+    <metro:MetroWindow.Resources>
+        <Style TargetType="TextBox">
+            <Setter Property="FontFamily" Value="Consolas" />
+            <Setter Property="FontSize" Value="28" />
+            <Setter Property="ContextMenu" Value="{x:Null}" />
+        </Style>
+    </metro:MetroWindow.Resources>
+
+    <DockPanel LastChildFill="True">
+
+
+        <ToolBar VerticalAlignment="Center" DockPanel.Dock="Top">
+
+            <Button x:Name="openFileButton" Content="打开..." />
+
+
+            <TextBlock
+                x:Name="indexDisplay"
+                Margin="10,0"
+                VerticalAlignment="Center"
+                FontSize="14"
+                Text="0/0" />
+
+            <Separator />
+
+            <Button
+                x:Name="setIndex"
+                Width="80"
+                Content="转到..." />
+
+            <ToggleButton
+                x:Name="hideWordToggleButton"
+                Width="100"
+                Content="隐藏单词"
+                IsThreeState="False" />
+
+        </ToolBar>
+
+        <StackPanel>
+            <TextBox x:Name="question" IsReadOnly="True" />
+            <TextBox
+                x:Name="answer"
+                IsUndoEnabled="False"
+                Text=""
+                UndoLimit="0" />
+            <TextBlock
+                x:Name="translation"
+                Margin="10"
+                FontSize="20"
+                TextWrapping="Wrap" />
+        </StackPanel>
+    </DockPanel>
+
+</metro:MetroWindow>

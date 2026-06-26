@@ -1,0 +1,47 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net10.0-windows</TargetFramework>
+		<UseWPF>true</UseWPF>
+		<UseWindowsForms>False</UseWindowsForms>
+		<SatelliteResourceLanguages>zh-Hans;en</SatelliteResourceLanguages>
+		<PublishDir>bin\$(MSBuildProjectName)\</PublishDir>
+		<CleanPublishFolder>true</CleanPublishFolder>
+	</PropertyGroup>
+
+	<ItemGroup>
+	  <Page Remove="App.xaml" />
+	  <Page Remove="ChineseTypingWindow.xaml" />
+	</ItemGroup>
+
+	<ItemGroup>
+    <Content Include="readme.md">
+	    <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+	  </Content>
+    <EmbeddedResource Include="App.xaml" />
+    <EmbeddedResource Include="ChineseTypingWindow.xaml" />
+    <Compile Include="App.fs" />
+    <Compile Include="KeyboardMappings.fs" />
+    <Compile Include="Hanzi.fs" />
+    <Compile Include="GreenWhite.fs" />
+    <Compile Include="ChineseTypingWindow.fs" />
+    <Compile Include="Program.fs" />
+  </ItemGroup>
+
+	<ItemGroup>
+	  <PackageReference Include="FSharp.Idioms" Version="1.5.10" />
+	  <PackageReference Include="FSharp.ReactiveWpf" Version="0.0.11" />
+	  <PackageReference Include="MahApps.Metro" Version="2.4.11" />
+	  <PackageReference Include="System.Reactive" Version="6.1.0" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <ProjectReference Include="..\..\PinyinParser\PinyinParser\PinyinParser.fsproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <PackageReference Update="FSharp.Core" Version="10.1.301" />
+	</ItemGroup>
+
+</Project>
