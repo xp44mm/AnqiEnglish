@@ -13,6 +13,7 @@
 	<ItemGroup>
 	  <Page Remove="App.xaml" />
 	  <Page Remove="ChineseTypingWindow.xaml" />
+	  <Page Remove="HanziWindow.xaml" />
 	</ItemGroup>
 
 	<ItemGroup>
@@ -20,28 +21,33 @@
 	    <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
 	  </Content>
     <EmbeddedResource Include="App.xaml" />
+    <EmbeddedResource Include="HanziWindow.xaml" />
     <EmbeddedResource Include="ChineseTypingWindow.xaml" />
     <Compile Include="App.fs" />
     <Compile Include="KeyboardMappings.fs" />
     <Compile Include="Hanzi.fs" />
     <Compile Include="GreenWhite.fs" />
     <Compile Include="ChineseTypingWindow.fs" />
+    <Compile Include="Essay.fs" />
+    <Compile Include="HanziWindow.fs" />
     <Compile Include="Program.fs" />
   </ItemGroup>
 
 	<ItemGroup>
-	  <PackageReference Include="FSharp.Idioms" Version="1.5.10" />
-	  <PackageReference Include="FSharp.ReactiveWpf" Version="0.0.11" />
+	  <PackageReference Include="FSharp.Idioms" Version="1.5.16" />
+	  <PackageReference Include="FSharp.ReactiveWpf" Version="0.1.3" />
 	  <PackageReference Include="MahApps.Metro" Version="2.4.11" />
-	  <PackageReference Include="System.Reactive" Version="6.1.0" />
+	  <PackageReference Include="System.Reactive" Version="7.0.0" />
 	</ItemGroup>
 
 	<ItemGroup>
-	  <ProjectReference Include="..\..\PinyinParser\PinyinParser\PinyinParser.fsproj" />
+	  <Reference Include="PinyinParser">
+	    <HintPath>..\..\PinyinParser\PinyinParser\bin\Release\netstandard2.0\PinyinParser.dll</HintPath>
+	  </Reference>
 	</ItemGroup>
 
 	<ItemGroup>
-	  <PackageReference Update="FSharp.Core" Version="10.1.301" />
+	  <PackageReference Update="FSharp.Core" Version="10.1.302" />
 	</ItemGroup>
 
 </Project>

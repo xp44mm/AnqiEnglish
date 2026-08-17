@@ -7,7 +7,6 @@
     Height="250"
     WindowStartupLocation="CenterScreen">
     <DockPanel LastChildFill="True">
-
         <ToolBar VerticalAlignment="Center" DockPanel.Dock="Top">
             <Button x:Name="openFileButton" Content="打开..." />
             <TextBlock

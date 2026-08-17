@@ -35,7 +35,7 @@ let dbls =
     fulls
     |> Map.map(fun hz ps -> ps |> Set.map Pinyin.getDoublePinyin)
 
-//双拼提示系统：用户输入声母时，显示该声母对应的所有可能韵母
+/// 双拼提示系统：用户输入声母时，显示该声母对应的所有可能韵母
 let vowels =
     fulls
     |> Map.values

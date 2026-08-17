@@ -25,8 +25,9 @@ type NewConceptEnglishTest(output: ITestOutputHelper) =
         chars
         |> Seq.toArray
         |> String
-        |> Decimal.parseInt
-        |> int
+        |> Int64.tryParse
+        |> Option.map int
+        |> Option.get
 
     [<Fact>]
     member _.``新文件名称``() =

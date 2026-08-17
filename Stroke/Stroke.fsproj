@@ -35,22 +35,25 @@
 		<Compile Include="Program.fs" />
 	</ItemGroup>
 
-	<ItemGroup />
-
 	<ItemGroup>
-		<PackageReference Include="FSharp.Idioms" Version="1.5.10" />
-		<PackageReference Include="FSharp.ReactiveWpf" Version="0.0.11" />
+		<PackageReference Include="FSharp.Idioms" Version="1.5.16" />
+		<PackageReference Include="FSharp.ReactiveWpf" Version="0.1.3" />
 		<PackageReference Include="MahApps.Metro" Version="2.4.11" />
-		<PackageReference Include="System.Reactive" Version="6.1.0" />
+		<PackageReference Include="System.Reactive" Version="7.0.0" />
 	</ItemGroup>
 
 	<ItemGroup>
-		<ProjectReference Include="..\..\PinyinParser\PinyinParser\PinyinParser.fsproj" />
 		<ProjectReference Include="..\Stroke.Scaffold\Stroke.Scaffold.csproj" />
 	</ItemGroup>
 
 	<ItemGroup>
-	  <PackageReference Update="FSharp.Core" Version="10.1.301" />
+	  <Reference Include="PinyinParser">
+	    <HintPath>..\..\PinyinParser\PinyinParser\bin\Release\netstandard2.0\PinyinParser.dll</HintPath>
+	  </Reference>
+	</ItemGroup>
+
+	<ItemGroup>
+	  <PackageReference Update="FSharp.Core" Version="10.1.302" />
 	</ItemGroup>
 
 </Project>

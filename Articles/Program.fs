@@ -12,5 +12,5 @@ open System.Windows.Threading
 let main _ =
     SynchronizationContext.SetSynchronizationContext(new DispatcherSynchronizationContext())
     let app = App.app
-    let window = ChineseTypingWindow.create()
+    let window = HanziWindow.create()
     app.Run(window)

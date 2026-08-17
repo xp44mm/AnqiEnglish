@@ -48,7 +48,7 @@ let createWindow () =
     //隐藏显示单词提示
     hideWordToggleButton.Click.Add(fun e ->
         match hideWordToggleButton.IsChecked with
-        | c when c = Nullable(true) -> question.Foreground <- question.Background
+        | c when c = Nullable(true) -> question.Foreground <- Brushes.Transparent
         | c when c = Nullable(false) -> question.Foreground <- answer.Foreground
         | _ -> ()
     )

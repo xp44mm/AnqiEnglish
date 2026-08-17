@@ -13,8 +13,6 @@ Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "Stroke", "Stroke\Stroke.fsp
 EndProject
 Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "Articles", "Articles\Articles.fsproj", "{F47A6943-2A49-4AE8-829A-74E791EE869C}"
 EndProject
-Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "PinyinParser", "..\PinyinParser\PinyinParser\PinyinParser.fsproj", "{A6D8B44D-393E-10BC-3795-6D095B140EE4}"
-EndProject
 Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "Vocabulary", "Vocabulary\Vocabulary.fsproj", "{C818C050-C704-4607-81A8-BED863669FF4}"
 EndProject
 Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "ChineseWords", "ChineseWords\ChineseWords.fsproj", "{555C1DC8-8338-48CF-9AC4-2C26EB62B3B7}"
@@ -45,10 +43,6 @@ Global
 		{F47A6943-2A49-4AE8-829A-74E791EE869C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F47A6943-2A49-4AE8-829A-74E791EE869C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{F47A6943-2A49-4AE8-829A-74E791EE869C}.Release|Any CPU.Build.0 = Release|Any CPU
-		{A6D8B44D-393E-10BC-3795-6D095B140EE4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{A6D8B44D-393E-10BC-3795-6D095B140EE4}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{A6D8B44D-393E-10BC-3795-6D095B140EE4}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{A6D8B44D-393E-10BC-3795-6D095B140EE4}.Release|Any CPU.Build.0 = Release|Any CPU
 		{C818C050-C704-4607-81A8-BED863669FF4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{C818C050-C704-4607-81A8-BED863669FF4}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C818C050-C704-4607-81A8-BED863669FF4}.Release|Any CPU.ActiveCfg = Release|Any CPU

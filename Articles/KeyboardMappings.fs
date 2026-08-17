@@ -125,8 +125,7 @@ let isMatch (currentChar: char) (keyboardInput: string) =
         Debug.WriteLine($"keyboard:{int key}")
         match keyMap.Value.TryGetValue(key) with
         | true, chars -> 
-            Debug.WriteLine($"chars:{stringify chars}")
-            
+            Debug.WriteLine($"chars:{stringify chars}")            
             List.contains currentChar chars
         | false, _ -> false
     else

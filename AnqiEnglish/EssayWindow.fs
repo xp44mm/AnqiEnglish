@@ -18,6 +18,7 @@ open System.Reactive.Linq
 open Microsoft.Win32
 
 open MahApps.Metro.Controls
+open FSharp.ReactiveWpf.GreenWhite
 
 /// 初始化主窗口并绑定事件
 let createWindow () =
@@ -74,7 +75,7 @@ let createWindow () =
 
     // 打开
     fileContent.Subscribe(fun (file, content) ->
-        Essay.initialArticle article content
+        initialArticle article content
         window.Title <- $"英文打字 - {Path.GetFileName(file)}"
         keyboard.Clear()
         charIndex.OnNext 0
@@ -97,7 +98,7 @@ let createWindow () =
 
                 // 计算字符索引
                 let chrIdx =
-                    Essay.getRunOffsetInParagraph run paragraph
+                    getRunOffsetInParagraph paragraph run
                     + textRange.Text.Length
 
                 charIndex.OnNext chrIdx
@@ -111,7 +112,7 @@ let createWindow () =
         .WithLatestFrom(fileContent)
         .Subscribe(fun struct (chrIdx1, (file, content)) ->
             let paragraph = article.Blocks |> Seq.head :?> Paragraph
-            Essay.updateParagraph paragraph content chrIdx1
+            updateParagraph paragraph content chrIdx1
         )
     |> disposable.Add
 
@@ -135,7 +136,7 @@ let createWindow () =
                 keyboard.Clear()
                 let c1 = c + 1
                 charIndex.OnNext c1
-                Essay.scrollToCurrent richTextBox c1
+                scrollToCurrent richTextBox c1
         )
     |> disposable.Add
 
